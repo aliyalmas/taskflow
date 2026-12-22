@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #FAF6F0;
+    color: #2E2620;
+  }
+
+  h1, h2, .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer components {
+  .tf-card {
+    @apply bg-card border border-border rounded-card shadow-card;
+  }
+
+  .tf-input {
+    @apply w-full rounded-lg border border-border bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-muted/70 focus:outline-none focus:ring-2 focus:ring-sage/40 focus:border-sage transition;
+  }
+
+  .tf-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-sage px-4 py-2.5 text-sm font-medium text-white hover:bg-sage-hover focus:outline-none focus:ring-2 focus:ring-sage/40 disabled:opacity-60 disabled:cursor-not-allowed transition;
+  }
+
+  .tf-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-border bg-white px-4 py-2.5 text-sm font-medium text-ink hover:bg-cream focus:outline-none focus:ring-2 focus:ring-sage/30 disabled:opacity-60 disabled:cursor-not-allowed transition;
+  }
+}
