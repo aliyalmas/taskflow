@@ -1,13 +1,12 @@
 # TaskFlow
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-aliya--taskflow.vercel.app-6B7F5E?style=for-the-badge)](https://aliya-taskflow.vercel.app)
+
 **Plan your work, track your progress.**
 
 TaskFlow is a calm, focused personal task manager featuring a drag-and-drop Kanban board, due-date tracking, and daily progress insights.
 
-## Live Demo
-
-- **Live demo:** <!-- Add deployed URL here -->
-- **Demo note:** Click **Try the demo** on the landing, login, or sign-up page — no sign-up needed. It resets and seeds 8 sample tasks so you can explore immediately.
+> **Demo note:** Click **Try the demo**, no sign-up needed. The first load can take up to a minute while the free server wakes up.
 
 ## Features
 
@@ -24,9 +23,20 @@ TaskFlow is a calm, focused personal task manager featuring a drag-and-drop Kanb
 
 ## Screenshots
 
-<!-- Add screenshots of Landing, Dashboard, and Kanban Board here -->
-- *Dashboard* — *(coming soon)*
-- *Kanban Board* — *(coming soon)*
+### Landing
+![TaskFlow Landing Page](docs/screenshots/landing.png)
+
+### Dashboard
+![TaskFlow Dashboard](docs/screenshots/dashboard.png)
+
+### Kanban Board
+![TaskFlow Kanban Board](docs/screenshots/board.png)
+
+## Deployment
+
+- **Frontend:** Vercel — [https://aliya-taskflow.vercel.app](https://aliya-taskflow.vercel.app)
+- **Backend:** Render — [https://taskflow-api-b6ea.onrender.com](https://taskflow-api-b6ea.onrender.com)
+- **Database:** MongoDB Atlas
 
 ## Running Locally
 
